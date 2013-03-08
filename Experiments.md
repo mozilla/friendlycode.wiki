@@ -16,6 +16,16 @@ This was created during the [January 2013 Prototypathon](http://brettgaylor.tumb
 
 [Demo](http://webmakerx.toolness.org/#/bpzokgjb) | [Git Branch](https://github.com/toolness/friendlycode/tree/webmaker-x)
 
+### Sandboxed Preview Frame Experiment
+
+By [toolness](https://twitter.com/toolness/), December 2012
+
+This is a proof-of-concept that runs the preview frame on a separate origin which is communicated with via `postMessage`, allowing users to anonymously publish webpages containing JavaScript without causing security vulnerabilities.
+
+The proof of concept was filed as part of [#162](https://github.com/mozilla/friendlycode/pull/162). In February, work on the [jschannelify branch](https://github.com/toolness/friendlycode/tree/jschannelify) was started to productionalize the concept.
+
+[Demo](http://sandboxed-jsthimble.toolness.org/)
+
 ### Slideshow Experiment
 
 By [toolness](https://twitter.com/toolness/), July 2012
