@@ -1,4 +1,4 @@
-### Timeline Experiment (Webmaker-X)
+### Timeline Experiment (aka WebmakerX)
 
 By [secretrobotron](https://twitter.com/secretrobotron/) and [toolness](https://twitter.com/toolness/), January 2013
 
