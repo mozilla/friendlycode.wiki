@@ -10,7 +10,7 @@ This was created during the [January 2013 Prototypathon](http://brettgaylor.tumb
 
 By [toolness](https://twitter.com/toolness/), July 2012
 
-This is an attempt to make it easy for authors to create a slideshow, and to use a GUI to place absolutely-positioned objects on a slide via the preview pane.
+This is an attempt to make it easy for authors to create a slideshow via Paul Rouget's [DZSlides](http://paulrouget.com/dzslides/), and to use a GUI to place absolutely-positioned objects on a slide via the preview pane.
 
 [Demo](http://labs.toolness.com/temp/thimble-dzslides-spike/?notypekit=1
 ) | [Git Branch](https://github.com/mozilla/friendlycode/tree/dzslides-spike)
