@@ -1,3 +1,13 @@
+### Collapsible Editor Pane
+
+By [pomax](http://pomax.nihongoresources.com/), February 2013
+
+This bookmarklet makes it possible for the code pane in Friendlycode to slide in and out, which obviates the need to publish just to see a full-page preview. It also makes it possible to develop interfaces that start out as GUI but reveal code as the user interacts with it, which is useful for not overwhelming newbies with lots of intimidating markup.
+
+This functionality should eventually be integrated into Friendlycode. Issue [#186](https://github.com/mozilla/friendlycode/issues/186) was filed to address this.
+
+[Blog post](http://pomax.nihongoresources.com/index.php?entry=1360336227)
+ 
 ### Timeline Experiment (aka WebmakerX)
 
 By [secretrobotron](https://twitter.com/secretrobotron/) and [toolness](https://twitter.com/toolness/), January 2013
