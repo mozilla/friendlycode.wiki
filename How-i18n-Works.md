@@ -63,6 +63,11 @@ localizers with their latest translations in-product. (Try viewing the source
 of that page; using the server to fetch localizations is just a simple change
 to the app's requirejs config.)
 
+# Further reading
+
+* The [pull request for Transifex support](https://github.com/mozilla/friendlycode/pull/175)
+* The [friendlycode transifex page](https://www.transifex.com/projects/p/friendlycode/)
+
   [friendlycode]: https://github.com/mozilla/friendlycode
   [transifex.com]: https://www.transifex.com/
   [requirejs]: http://requirejs.org/
