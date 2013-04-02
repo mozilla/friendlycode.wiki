@@ -26,6 +26,20 @@ The proof of concept was filed as part of [#162](https://github.com/mozilla/frie
 
 [Demo](http://sandboxed-jsthimble.toolness.org/)
 
+### Webmaker Project Creator Experiment
+
+By [toolness](https://twitter.com/toolness/), August 2012
+
+This is an experiment into using Thimble to create Webmaker projects--both the "metadata" pages that appear on webmaker.org, as well as their accompanying Thimble HTML pages. The data for each project is actually saved to a git repository on a [git-browserid-cors](https://github.com/toolness/git-browserid-cors) server; every time the user clicks "publish", a commit is made to the repository.
+
+Furthermore, users can drag images into the Thimble editor pane from their desktop, which uploads the image as a commit to the backing git repository and inserts an `<img>` tag into the HTML source with the `src` attribute set accordingly.
+
+Persona login is required to commit anything to the backing git repository. The email used to login is also used as the author of each commit.
+
+*Currently, the git repository for this experiment is unavailable, but all relevant source is client-side, unminified, and can be seen via View Source.*
+
+[Demo](http://wpc.toolness.org/?p=lol)
+
 ### Slideshow Experiment
 
 By [toolness](https://twitter.com/toolness/), July 2012
